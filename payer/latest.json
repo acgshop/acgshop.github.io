@@ -1,23 +1,23 @@
 {
-  "version": "1.1.1",
-  "notes": "· 修正：地址上还有之前租的能量（还在租用时间内）时，不再重复租用、重复扣 Gas 余额\n· 修正：打款钱包的 TRX 不够付带宽时，不再先租能量（以前会白花 Gas 余额，交易仍被网络拒绝）\n· 说明更正：Gas 只抵扣能量；带宽每个地址每天约有一笔免费，之后每笔约 0.35 TRX，打款钱包里要留一点 TRX\n· 币种图标改用各币种与各网络的正式标志",
-  "pub_date": "2026-12-21T07:59:20Z",
+  "version": "1.1.2",
+  "notes": "· 安全：核准与打款只认画面上看到的那一笔；网站把同一笔任务列两次，会直接拦下不付\n· 安全：支付宝、易支付、微信的收款核实更严格（重复字段、商户号、币种都要对上），每笔打款前会再核实一次，已退款或关单就不付\n· 修正：打款台中途关闭后重新打开，已签名的打款会先到链上核对，不会重复付款\n· 修正：地址上已有足够能量时不再改向其他网站重复租用；租用结果不明时也不会换网站再租\n· 修正：自动归集补手续费的结果不明时会持续追踪，不会重复补款\n· 改进：批次打款逐笔显示结果；查不到的余额显示「—」，不再误显示为 0\n· 改进：同一台电脑只能同时开一个打款台；锁定时不能改设置、略过任务或切换 Gas",
+  "pub_date": "2026-12-21T11:00:01Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUYjhFUXFMMGhSYzVhN3ZSdFBDSjRBa1JBTVVzYVdWNWtwUW5nSlBKRFhBTnBsRWpyWWZYY1d1bEJKT1VocUFKSXpXeXNscWZLTkRmVlpoWStMQmZRV3p0djF2cU4raHdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODM5OTYwCWZpbGU6QUNHLVBheWVyLTEuMS4xLW1hY09TLmFwcC50YXIuZ3oKb1V0OUIzV2EzZ1laNU51eDRWRkpHaDE4VXdSWWI3V1YxUlg0Qm92ZHIvU1ZDbzNLczQrSktVY2sxNDhKRmxYaG5rN1lzdTE1QVZtS0laVm1wRXJjQ1E9PQo=",
-      "url": "https://github.com/acgshop/acgshop.github.io/releases/download/payer-v1.1.1/ACG-Payer-1.1.1-macOS.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUYjhFUXFMMGhSYy84WUdTNU5Ra3hBZzd3a21uMHd3TmNDVmd1eGhhNTNaYmgxaDhsWTRjTlAyTHQxSkd1dDY0YkdpbFAvaXNocG1CalljY1BKak0ybHFrWklFbVdQdHdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODUwODAxCWZpbGU6QUNHLVBheWVyLTEuMS4yLW1hY09TLmFwcC50YXIuZ3oKTlBaalhBejkxQTlCT0YvWENzMG9MYkxTZ0dONkpnYlF5ZDJkM3hTaFl2dmZpT3VYbnlKdldpWnRUUUYzZjJ6VWZldGQvZ3E3RU83Wks5K283VnFDQnc9PQo=",
+      "url": "https://github.com/acgshop/acgshop.github.io/releases/download/payer-v1.1.2/ACG-Payer-1.1.2-macOS.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUYjhFUXFMMGhSYzVhN3ZSdFBDSjRBa1JBTVVzYVdWNWtwUW5nSlBKRFhBTnBsRWpyWWZYY1d1bEJKT1VocUFKSXpXeXNscWZLTkRmVlpoWStMQmZRV3p0djF2cU4raHdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODM5OTYwCWZpbGU6QUNHLVBheWVyLTEuMS4xLW1hY09TLmFwcC50YXIuZ3oKb1V0OUIzV2EzZ1laNU51eDRWRkpHaDE4VXdSWWI3V1YxUlg0Qm92ZHIvU1ZDbzNLczQrSktVY2sxNDhKRmxYaG5rN1lzdTE1QVZtS0laVm1wRXJjQ1E9PQo=",
-      "url": "https://github.com/acgshop/acgshop.github.io/releases/download/payer-v1.1.1/ACG-Payer-1.1.1-macOS.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUYjhFUXFMMGhSYy84WUdTNU5Ra3hBZzd3a21uMHd3TmNDVmd1eGhhNTNaYmgxaDhsWTRjTlAyTHQxSkd1dDY0YkdpbFAvaXNocG1CalljY1BKak0ybHFrWklFbVdQdHdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODUwODAxCWZpbGU6QUNHLVBheWVyLTEuMS4yLW1hY09TLmFwcC50YXIuZ3oKTlBaalhBejkxQTlCT0YvWENzMG9MYkxTZ0dONkpnYlF5ZDJkM3hTaFl2dmZpT3VYbnlKdldpWnRUUUYzZjJ6VWZldGQvZ3E3RU83Wks5K283VnFDQnc9PQo=",
+      "url": "https://github.com/acgshop/acgshop.github.io/releases/download/payer-v1.1.2/ACG-Payer-1.1.2-macOS.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUYjhFUXFMMGhSYzNkL2xZeEJhdzRYUnp4TVZjUjJ6Mk80a2hCSWx4RlV6cnhsc3hGd3ZraFREU1d1WHU1dXExUGxHNVVzdnNmTlcvRTFCczRybGpMdytiZFV3eWxaZ3dnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODM5OTYwCWZpbGU6QUNHLVBheWVyLTEuMS4xLVdpbmRvd3MteDY0LXNldHVwLmV4ZQp1UlhrY09wS2JHbDN4TVkxOVlHQ3JoSCtqOW5xMnM2REpWVS9URlovUDJBL1JSYUY0MTlnNFZGckdybEcyUHdHV29BdTEwYk1VRE9UaFN5K0VhNlREQT09Cg==",
-      "url": "https://github.com/acgshop/acgshop.github.io/releases/download/payer-v1.1.1/ACG-Payer-1.1.1-Windows-x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUYjhFUXFMMGhSY3lWVUtaVzc5Tktta0xTOGpOQjA2b1UxU2RJc1A1R05hSlZRTUg1L1ovUkMrem5iRGdQbTFlbjNzUmJMMUYrdnRJbHpreFppTjVuMGtraVBYVjcxUWdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODUwODAxCWZpbGU6QUNHLVBheWVyLTEuMS4yLVdpbmRvd3MteDY0LXNldHVwLmV4ZQpudENlWnJmbmZMZFM1YVFzSkVxWFk1bXEyTmQ5U0x6QlZYSUJKQUwzTll0TnBaNjZGVlhhMHFXMW9FbWZDSS9qb1I2MUlBZzhiQUY0Qkxzb0Jrb3lEUT09Cg==",
+      "url": "https://github.com/acgshop/acgshop.github.io/releases/download/payer-v1.1.2/ACG-Payer-1.1.2-Windows-x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUYjhFUXFMMGhSYzNkL2xZeEJhdzRYUnp4TVZjUjJ6Mk80a2hCSWx4RlV6cnhsc3hGd3ZraFREU1d1WHU1dXExUGxHNVVzdnNmTlcvRTFCczRybGpMdytiZFV3eWxaZ3dnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODM5OTYwCWZpbGU6QUNHLVBheWVyLTEuMS4xLVdpbmRvd3MteDY0LXNldHVwLmV4ZQp1UlhrY09wS2JHbDN4TVkxOVlHQ3JoSCtqOW5xMnM2REpWVS9URlovUDJBL1JSYUY0MTlnNFZGckdybEcyUHdHV29BdTEwYk1VRE9UaFN5K0VhNlREQT09Cg==",
-      "url": "https://github.com/acgshop/acgshop.github.io/releases/download/payer-v1.1.1/ACG-Payer-1.1.1-Windows-x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUYjhFUXFMMGhSY3lWVUtaVzc5Tktta0xTOGpOQjA2b1UxU2RJc1A1R05hSlZRTUg1L1ovUkMrem5iRGdQbTFlbjNzUmJMMUYrdnRJbHpreFppTjVuMGtraVBYVjcxUWdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODUwODAxCWZpbGU6QUNHLVBheWVyLTEuMS4yLVdpbmRvd3MteDY0LXNldHVwLmV4ZQpudENlWnJmbmZMZFM1YVFzSkVxWFk1bXEyTmQ5U0x6QlZYSUJKQUwzTll0TnBaNjZGVlhhMHFXMW9FbWZDSS9qb1I2MUlBZzhiQUY0Qkxzb0Jrb3lEUT09Cg==",
+      "url": "https://github.com/acgshop/acgshop.github.io/releases/download/payer-v1.1.2/ACG-Payer-1.1.2-Windows-x64-setup.exe"
     }
   }
 }
