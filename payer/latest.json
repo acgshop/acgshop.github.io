@@ -1,0 +1,23 @@
+{
+  "version": "1.1.0",
+  "notes": "· 自动更新：有新版本会提醒你，一键安装；正在打款时会等这一笔完成再更新\n· Gas 能量：总览能看到每个网站的 Gas 余额、能抵扣几笔；设置里可以开关\n· 修正：打款台转 USDT（TRC20）时没有用上网站 Gas 能量的问题\n· 壁纸：设置里可以换成自己的图片，并调整暗度、模糊和显示方式\n· 侧栏可以拖动调整宽度，双击还原",
+  "pub_date": "2026-12-21T06:38:20Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUYjhFUXFMMGhSY3hLeVo3TTB2TVhFY29uRVdTVnlDTnl2Q0dPQi9JeEM3WlFYbUNjSmk1UGNHSzhWdVAzV05YK1h4MmJSbnQxNllFZUhOZ04zRkY5NUhDcTF0SXFmNlFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODM1MTAwCWZpbGU6QUNHLVBheWVyLTEuMS4wLW1hY09TLmFwcC50YXIuZ3oKYXZMb25QUXhsemxkR09FTW44MXRtb1B4c1lYcHo2amVVUmk1SGdVdml1U1FaL2RDcWdrSlRxOGxxOUpZWGRLeGlndnpMOXJOZWl5a2MrOGx5V05FQVE9PQo=",
+      "url": "https://github.com/acgshop/acgshop.github.io/releases/download/payer-v1.1.0/ACG-Payer-1.1.0-macOS.app.tar.gz"
+    },
+    "darwin-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUYjhFUXFMMGhSY3hLeVo3TTB2TVhFY29uRVdTVnlDTnl2Q0dPQi9JeEM3WlFYbUNjSmk1UGNHSzhWdVAzV05YK1h4MmJSbnQxNllFZUhOZ04zRkY5NUhDcTF0SXFmNlFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODM1MTAwCWZpbGU6QUNHLVBheWVyLTEuMS4wLW1hY09TLmFwcC50YXIuZ3oKYXZMb25QUXhsemxkR09FTW44MXRtb1B4c1lYcHo2amVVUmk1SGdVdml1U1FaL2RDcWdrSlRxOGxxOUpZWGRLeGlndnpMOXJOZWl5a2MrOGx5V05FQVE9PQo=",
+      "url": "https://github.com/acgshop/acgshop.github.io/releases/download/payer-v1.1.0/ACG-Payer-1.1.0-macOS.app.tar.gz"
+    },
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUYjhFUXFMMGhSYy9Ua1A4Szd6SklDK0hCa2hOUFQyemFPWW1CbGhxQWw4V1hyOTgxRmFyT1lBQ1BwWkwrbnBSbEx5bzNqQUdFcnl6cysvM0RUdGFLRlFyMi9PaDY4VVFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODM1MTAwCWZpbGU6QUNHLVBheWVyLTEuMS4wLVdpbmRvd3MteDY0LXNldHVwLmV4ZQpFYWE3OFgyclpoS3NUaE5EcVdrdFp0L1Y3Q2c3cWZXVzNEenQ2clZQSVFDS0pNWk9hODdrY051OThOMTdQVWdOcUMzZFQ3VVlwQXFFeGs5ckc5ZTVEZz09Cg==",
+      "url": "https://github.com/acgshop/acgshop.github.io/releases/download/payer-v1.1.0/ACG-Payer-1.1.0-Windows-x64-setup.exe"
+    },
+    "windows-x86_64-nsis": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUYjhFUXFMMGhSYy9Ua1A4Szd6SklDK0hCa2hOUFQyemFPWW1CbGhxQWw4V1hyOTgxRmFyT1lBQ1BwWkwrbnBSbEx5bzNqQUdFcnl6cysvM0RUdGFLRlFyMi9PaDY4VVFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODM1MTAwCWZpbGU6QUNHLVBheWVyLTEuMS4wLVdpbmRvd3MteDY0LXNldHVwLmV4ZQpFYWE3OFgyclpoS3NUaE5EcVdrdFp0L1Y3Q2c3cWZXVzNEenQ2clZQSVFDS0pNWk9hODdrY051OThOMTdQVWdOcUMzZFQ3VVlwQXFFeGs5ckc5ZTVEZz09Cg==",
+      "url": "https://github.com/acgshop/acgshop.github.io/releases/download/payer-v1.1.0/ACG-Payer-1.1.0-Windows-x64-setup.exe"
+    }
+  }
+}
