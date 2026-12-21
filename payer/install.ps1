@@ -20,11 +20,11 @@ param([switch]$Uninstall, [switch]$NoLaunch)
     $ErrorActionPreference = 'Stop'
     $ProgressPreference = 'SilentlyContinue'
 
-    $Version = '1.1.0'
-    $Tag = 'payer-v1.1.0'
+    $Version = '1.1.1'
+    $Tag = 'payer-v1.1.1'
     $Repo = 'acgshop/acgshop.github.io'
-    $Asset = 'ACG-Payer-1.1.0-Windows-x64-setup.exe'
-    $Sha256 = 'ec4f4e502b7a705c9ccb47698f9cd4f1385dfd3eccc0d068523a30668d60f140'
+    $Asset = 'ACG-Payer-1.1.1-Windows-x64-setup.exe'
+    $Sha256 = '8337f3e24ef86796bfd57f6676857f90a5e9809399f8f21dd7a87ffa0d5e6f95'
     $AppName = 'ACG Payer'
     $UninstallKey = "HKCU:\Software\Microsoft\Windows\CurrentVersion\Uninstall\$AppName"
     $DataDir = Join-Path $env:APPDATA 'net.acgshop.payer'
