@@ -1,0 +1,86 @@
+<!doctype html><html lang="zh-TW"><head><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'sha256-EehD3IuZR9gxLWX1+m5u+py9S9WewN37yMQGGOUw1Mg='; script-src 'sha256-HngsxnGBDCmazNAzcq1VC+zzwZy9KT2ZGd6gk3C7YX8='; img-src 'self'; form-action 'none'; base-uri 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="referrer" content="no-referrer">
+<title>區塊鏈錢包 · 官方簽名頁</title><meta name="description" content="商城裡的區塊鏈錢包在這裡解密和簽署。頁面由 GitHub 直接提供，商城網站改不了它，也拿不到錢包密碼和通行密鑰。"><link rel="icon" type="image/svg+xml" href="../img/signer.svg"><style>:root{color-scheme:light dark;--bg:#fff;--sunk:#f4f5f7;--sf:#fff;--ink:#14171b;--ink2:#474e58;--ink3:#69717c;--line:rgba(20,23,27,.1);--line2:rgba(20,23,27,.18);--shot:0 0 0 1px rgba(20,23,27,.1),0 30px 60px -24px rgba(20,23,27,.28),0 12px 24px -16px rgba(20,23,27,.18);--ok:#0b7a4b;--mono:ui-monospace,"SF Mono",SFMono-Regular,"Cascadia Mono",Menlo,Consolas,monospace;--font:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC",sans-serif}
+:root:lang(zh-TW){--font:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"PingFang TC","Microsoft JhengHei","Noto Sans CJK TC",sans-serif}
+:root:lang(ja){word-break:auto-phrase;--font:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic UI",Meiryo,"Noto Sans CJK JP",sans-serif}
+@media (prefers-color-scheme:dark){:root{--bg:#111315;--sunk:#1a1d20;--sf:#1e2125;--ink:#eef0f3;--ink2:#b9bfc8;--ink3:#8f96a1;--line:rgba(255,255,255,.1);--line2:rgba(255,255,255,.2);--shot:0 0 0 1px rgba(255,255,255,.13),0 30px 60px -20px rgba(0,0,0,.7);--ok:#5cc995}}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font:14px/1.65 var(--font);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+ul,ol{list-style:none}
+svg,img{display:block;flex:none}
+a{color:var(--acc);text-decoration:none}
+a:hover{text-decoration:underline;text-underline-offset:3px}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:6px}
+.w{max-width:968px;margin:0 auto;padding:0 24px}
+.top{display:flex;align-items:center;gap:20px;height:64px}
+.top-h{display:flex;align-items:center;gap:7px;margin-right:auto;color:var(--ink2);font-size:13px;font-weight:550}
+.top-h svg{color:var(--ink3)}
+.langs{display:flex;gap:18px;font-size:12.5px}
+.langs a,.langs b{color:var(--ink3);font-weight:450;white-space:nowrap}
+.langs b{color:var(--ink);font-weight:600}
+h1{font-size:38px;line-height:1.2;letter-spacing:-.015em;font-weight:700;text-wrap:balance}
+h2{font-size:21px;line-height:1.35;letter-spacing:-.008em;font-weight:680}
+.lead{font-size:15.500px;line-height:1.7;color:var(--ink2);text-wrap:pretty}
+.muted{color:var(--ink3);font-size:12.5px}
+.cmd{display:flex;align-items:center;gap:4px;min-height:48px;padding:5px 6px 5px 18px;border-radius:14px;background:var(--sunk);box-shadow:inset 0 0 0 1px var(--line);text-align:left}
+.cmd code{flex:1;min-width:0;padding:6px 0;font:13px/1.6 var(--mono);overflow-wrap:anywhere;-webkit-user-select:all;user-select:all;cursor:text}
+.cp{position:relative;width:36px;height:36px;border-radius:10px;display:grid;place-items:center;flex:none;color:var(--ink3);transition:background .15s,color .15s}
+.cp[hidden]{display:none}
+.cp:hover{background:var(--line);color:var(--ink)}
+.cp svg{grid-area:1/1;transition:opacity .16s,transform .16s}
+.cp svg+svg{opacity:0;transform:scale(.6);color:var(--ok)}
+.cp.done svg{opacity:0;transform:scale(.6)}
+.cp.done svg+svg{opacity:1;transform:none}
+.facts{display:grid;grid-template-columns:repeat(var(--n,3),1fr);border-top:1px solid var(--line)}
+.facts li{padding:20px 24px 4px 0}
+.facts li+li{padding-left:24px;border-left:1px solid var(--line)}
+.facts b{display:block;font-weight:620;margin-bottom:5px}
+.facts p{color:var(--ink2);font-size:13px;line-height:1.7;text-wrap:pretty}
+.shot{display:block;width:100%;height:auto}
+.foot{margin-top:72px;border-top:1px solid var(--line)}
+.foot .w{display:flex;flex-wrap:wrap;gap:6px 22px;padding-top:22px;padding-bottom:40px;color:var(--ink3);font-size:12.5px}
+.foot span{margin-right:auto}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media (max-width:760px){.w{padding:0 20px}.top{height:auto;min-height:56px;padding-top:12px;padding-bottom:10px;flex-wrap:wrap;gap:8px 18px}.langs{gap:15px}h1{font-size:30px}h2{font-size:19px}.lead{font-size:15px}
+.facts{grid-template-columns:1fr}.facts li{padding:15px 0}.facts li+li{padding-left:0;border-left:0;border-top:1px solid var(--line)}.facts p{font-size:13.500px}.foot{margin-top:52px}.foot span{width:100%}.cp{width:42px;height:42px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}:root{--acc:#0b6b63;--acc-soft:#e8f3f1;--halo:rgba(11,107,99,.14)}
+@media (prefers-color-scheme:dark){:root{--acc:#45c5b5;--acc-soft:#16302d;--halo:rgba(69,197,181,.18)}}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:72px;align-items:center;padding-top:36px;padding-bottom:68px}
+.brand{display:flex;align-items:center;gap:12px;margin-bottom:22px;color:var(--ink2);font-weight:600}
+.hero h1{margin-bottom:14px}
+.look{margin-top:30px;padding-top:26px;border-top:1px solid var(--line)}
+.look h2{font-size:16px}
+.look p{margin-top:4px;color:var(--ink2);text-wrap:pretty}
+.addr{display:inline-flex;align-items:center;gap:9px;margin-top:14px;padding:9px 18px 9px 15px;border-radius:99px;background:var(--acc-soft);color:var(--acc);font-size:15px;font-weight:620;letter-spacing:.005em}
+.win{border-radius:16px;overflow:hidden;background:var(--sf);box-shadow:var(--shot)}
+.bar{display:flex;align-items:center;gap:7px;height:46px;padding:0 14px;background:var(--sunk);border-bottom:1px solid var(--line)}
+.bar i{width:11px;height:11px;border-radius:50%;background:#ff5f57}.bar i+i{background:#febc2e}.bar i+i+i{background:#28c840}
+.bar span{flex:1;display:flex;align-items:center;justify-content:center;gap:6px;height:28px;margin:0 38px 0 12px;border-radius:9px;background:var(--sf);color:var(--acc);font-size:12.500px;font-weight:600;box-shadow:0 0 0 1.500px var(--acc),0 0 0 5px var(--halo)}
+.print{margin-top:60px}
+.print-h{display:flex;align-items:baseline;gap:12px}
+.print>p{margin:6px 0 16px;color:var(--ink2);text-wrap:pretty}
+.sum{margin-top:12px;font:12.500px/1.7 var(--mono);color:var(--ink2);overflow-wrap:anywhere}
+.desk{display:flex;align-items:center;gap:18px;margin-top:56px;padding:20px 24px 20px 20px;border-radius:18px;background:var(--sunk);color:var(--ink);transition:background .15s}
+.desk:hover{text-decoration:none;background:var(--line)}
+.desk img{width:56px;height:56px}
+.desk span{flex:1;min-width:0}
+.desk b{display:block;font-size:15px;font-weight:650}
+.desk small{display:block;margin-top:2px;color:var(--ink2);font-size:13px;text-wrap:pretty}
+.desk em{display:flex;align-items:center;gap:6px;font-style:normal;font-weight:600;color:var(--acc);white-space:nowrap}
+@media (max-width:900px){.hero{grid-template-columns:1fr;gap:44px;padding-top:20px;padding-bottom:52px}.win{max-width:400px;width:100%;margin:0 auto}}
+@media (max-width:600px){.desk{flex-wrap:wrap;gap:14px;padding:18px}.desk em{width:100%;padding-left:70px;margin-top:-6px}.print{margin-top:44px}.desk{margin-top:44px}}</style></head><body>
+<header class="top w"><a class="top-h" href="../zh-TW/"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.5 10.5V8a4.5 4.5 0 0 1 9 0v2.5M6.5 10.5h11a1.5 1.5 0 0 1 1.5 1.5v6.5a1.5 1.5 0 0 1-1.5 1.5h-11A1.5 1.5 0 0 1 5 18.500V12a1.5 1.5 0 0 1 1.5-1.5z"/></svg>acgshop.github.io</a><nav class="langs" aria-label="Language"><a href="../" hreflang="zh-CN" lang="zh-CN">简体中文</a><b aria-current="page">繁體中文</b><a href="../en/" hreflang="en" lang="en">English</a><a href="../ja/" hreflang="ja" lang="ja">日本語</a></nav></header>
+<main><section class="hero w"><div>
+<div class="brand"><svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 32 32"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#159083"/><stop offset="1" stop-color="#07564e"/></linearGradient></defs><rect width="32" height="32" rx="9.5" fill="url(#g)"/><path transform="translate(5.2 5) scale(.9)" fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M12 2.6 4.6 5.4v5.4c0 4.4 3.1 8.5 7.4 9.6 4.3-1.1 7.4-5.2 7.4-9.6V5.4zM9.2 11.2V9.6a2.8 2.8 0 0 1 5.6 0v1.6M8.6 11.2h6.8v4.6H8.6z"/></svg>區塊鏈錢包</div>
+<h1>官方簽名頁</h1><p class="lead">商城裡的區塊鏈錢包在這裡解密和簽署。頁面由 GitHub 直接提供，商城網站改不了它，也拿不到錢包密碼和通行密鑰。</p>
+<div class="look"><h2>輸入密碼前，先看網址列</h2><p>只有這個網址是官方簽名頁。其他網址要求輸入錢包密碼，一律不要輸入。</p><div class="addr"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.5 10.5V8a4.5 4.5 0 0 1 9 0v2.5M6.5 10.5h11a1.5 1.5 0 0 1 1.5 1.5v6.5a1.5 1.5 0 0 1-1.5 1.5h-11A1.5 1.5 0 0 1 5 18.500V12a1.5 1.5 0 0 1 1.5-1.5z"/></svg>acgshop.github.io</div></div></div>
+<div class="win"><div class="bar"><i></i><i></i><i></i><span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.5 10.5V8a4.5 4.5 0 0 1 9 0v2.5M6.5 10.5h11a1.5 1.5 0 0 1 1.5 1.5v6.5a1.5 1.5 0 0 1-1.5 1.5h-11A1.5 1.5 0 0 1 5 18.500V12a1.5 1.5 0 0 1 1.5-1.5z"/></svg>acgshop.github.io</span></div><picture><source media="(prefers-color-scheme:dark)" srcset="../img/signer-zh-TW-dark.webp"><img class="shot" src="../img/signer-zh-TW-light.webp" width="480" height="660" alt="官方簽名頁的轉帳確認視窗"></picture></div></section>
+<div class="w"><ul class="facts"><li><b>從商城的錢包開啟</b><p>在商城的「錢包」裡轉帳、匯出或備份時，簽名頁會自動彈出，不用自己來這裡。</p></li><li><b>頁面不連網路</b><p>頁面的安全原則禁止一切網路請求。密碼、私鑰和助記詞不會離開這台裝置。</p></li><li><b>以簽名頁顯示的為準</b><p>簽名頁上的收款位址和金額，就是實際會轉出的。和商城裡看到的不一樣時，不要簽署。</p></li></ul>
+<section class="print"><div class="print-h"><h2>頁面指紋</h2></div><p>每次發布的 SHA-256 和改動都公開在 GitHub 儲存庫。執行下面的指令，得到的結果應與這裡一致。</p>
+<div class="cmd"><code tabindex="0">curl -s https://<wbr>acgshop.github.io/<wbr>signer/<wbr>v3/ | shasum -a 256</code><button type="button" class="cp" hidden aria-label="複製" data-done="已複製"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 9.500A1.500 1.500 0 0 1 10.500 8h8A1.500 1.500 0 0 1 20 9.500v9a1.500 1.500 0 0 1-1.500 1.500h-8A1.500 1.500 0 0 1 9 18.500zM15 8V5.500A1.500 1.500 0 0 0 13.500 4h-8A1.500 1.500 0 0 0 4 5.500v8A1.500 1.500 0 0 0 5.500 15H9"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.500l4.500 4.500L19 7.500"/></svg></button></div><p class="sum">230293ffabd75cca479df92e2c1d2414f0c635624de4c208c7b9e4513b2ec10a <span class="muted">版本 3.0.2</span></p></section>
+<a class="desk" href="../payer/zh-TW/"><img src="../img/payer.svg" width="56" height="56" alt=""><span><b>打款台</b><small>裝在自己電腦上的打款程式，替網站處理購買與提現打款。支援 macOS 與 Windows。</small></span><em>安裝與使用<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></em></a></div></main>
+<footer class="foot"><div class="w"><span>由 GitHub Pages 提供。這個網域只放簽名頁、打款台的安裝頁和這一頁。</span><a href="https://github.com/acgshop/acgshop.github.io">GitHub 儲存庫</a></div></footer>
+<script>(function(d){var w=d.getElementById('o-win');if(w&&/Win/.test(navigator.platform||navigator.userAgent))w.checked=true;d.querySelectorAll('.cp').forEach(function(b){var c=b.parentNode.querySelector('code'),l=b.getAttribute('aria-label'),t;b.hidden=false;b.addEventListener('click',function(){navigator.clipboard.writeText(c.textContent).then(function(){b.classList.add('done');b.setAttribute('aria-label',b.dataset.done);clearTimeout(t);t=setTimeout(function(){b.classList.remove('done');b.setAttribute('aria-label',l)},1800)},function(){getSelection().selectAllChildren(c)})})})})(document)</script></body></html>
