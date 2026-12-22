@@ -16,11 +16,11 @@
 
 set -eu
 
-VERSION="1.1.2"
-TAG="payer-v1.1.2"
+VERSION="1.1.3"
+TAG="payer-v1.1.3"
 REPO="acgshop/acgshop.github.io"
-ASSET="ACG-Payer-1.1.2-macOS.zip"
-SHA256="5d72cff294a8ca2d86591b777eec957af2885465ac5d645be6c3534a7d5c637d"
+ASSET="ACG-Payer-1.1.3-macOS.zip"
+SHA256="9344774af44b12c39e88727b5782d270a9e8ec868522a5cb099d985e01b6fc84"
 APP_NAME="ACG Payer"
 BUNDLE_ID="net.acgshop.payer"
 DATA_DIR="$HOME/Library/Application Support/net.acgshop.payer"

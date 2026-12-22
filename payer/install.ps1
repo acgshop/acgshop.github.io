@@ -20,11 +20,11 @@ param([switch]$Uninstall, [switch]$NoLaunch)
     $ErrorActionPreference = 'Stop'
     $ProgressPreference = 'SilentlyContinue'
 
-    $Version = '1.1.2'
-    $Tag = 'payer-v1.1.2'
+    $Version = '1.1.3'
+    $Tag = 'payer-v1.1.3'
     $Repo = 'acgshop/acgshop.github.io'
-    $Asset = 'ACG-Payer-1.1.2-Windows-x64-setup.exe'
-    $Sha256 = 'ffbc54bbe8727addf4a5aed0758e2add49c31196f465396fa2a2af26d41fbdeb'
+    $Asset = 'ACG-Payer-1.1.3-Windows-x64-setup.exe'
+    $Sha256 = '22f3e1624d879f963225568b86c7af0627335b96e119cfe2e55ac11d74db0241'
     $AppName = 'ACG Payer'
     $UninstallKey = "HKCU:\Software\Microsoft\Windows\CurrentVersion\Uninstall\$AppName"
     $DataDir = Join-Path $env:APPDATA 'net.acgshop.payer'
@@ -54,12 +54,31 @@ param([switch]$Uninstall, [switch]$NoLaunch)
         if ($k.PSObject.Properties['UninstallString']) { $un = ($k.UninstallString -replace '"', '') -replace '\s+/.*$', '' }
         return [pscustomobject]@{ Exe = $exe; Uninstaller = $un }
     }
-    # Asks the app to close and waits for it; never kills it, which could stop it in the middle of a payment.
+    # Asks the app to close and waits for it; never kills it, which could stop it in the middle of a payment. While it pays
+    # by itself it answers the first request with a question and the second by closing, so the request is repeated.
+    # Of a minimised app Windows names some helper window as the main one, which ignores all this: starting the app a
+    # second time only brings back the window of the first.
     function Stop-App([string]$Exe) {
         if (-not $Exe) { return }
+        $until = (Get-Date).AddSeconds(45)
         $p = @(Get-Process -ErrorAction SilentlyContinue | Where-Object { try { $_.Path -eq $Exe } catch { $false } })
-        foreach ($x in $p) { $null = $x.CloseMainWindow() }
-        foreach ($x in $p) { if (-not $x.WaitForExit(30000)) { Fail $T.StillRunning } }
+        $raised = $false
+        foreach ($x in $p) {
+            while (-not $x.HasExited) {
+                if ((Get-Date) -gt $until) { Fail $T.StillRunning }
+                try {
+                    $x.Refresh()
+                    if (-not $raised -and $x.MainWindowTitle -ne $AppName) {
+                        $raised = $true
+                        Start-Process -FilePath $Exe
+                        Start-Sleep -Seconds 1
+                        continue
+                    }
+                    $null = $x.CloseMainWindow()
+                } catch { }
+                $null = $x.WaitForExit(2000)
+            }
+        }
     }
 
     Title
